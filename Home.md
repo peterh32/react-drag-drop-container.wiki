@@ -1,5 +1,8 @@
 Welcome to the react-drag-drop-container wiki!
 
+## Release 6.1.0
+Fix problem with dragging on an iphone screen that's zoomed in. Also make scrolling smoother when you drag to the edge of the screen.
+
 ## Release 6.0.0
 Added `render` prop so you can use components as wrappers with children or use them as children with render-prop. Also `highlightClassName` property for automatic highlight on hover.
 
